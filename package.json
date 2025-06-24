@@ -83,7 +83,7 @@
         "tslint": "latest",
         "typescript": "next",
         "vinyl": "latest",
-        "xml2js": "^0.4.19"
+        "xml2js": "^0.5.0"
     },
     "scripts": {
         "pretest": "jake tests",
